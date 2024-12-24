@@ -11,9 +11,9 @@ Welcome to the zhdabiao.github.io wiki!
     Resource address http://jsrun.net/mIzKp
 
 ![界面1](https://github.com/user-attachments/assets/1dd7bc6e-573b-4365-b755-a780284238dd)
+界面展示1
 ![界面2](https://github.com/user-attachments/assets/dd4dd2f4-4b4f-433c-b570-60e03abc4e4d)
-![适应屏幕界面1](https://github.com/user-attachments/assets/b4973cf3-97b9-451b-8bce-ab2582e6f2a3)
-![适应屏幕界面2](https://github.com/user-attachments/assets/8eb0840c-2ccb-49c5-bcb9-4b6acbd0b78a)
+界面展示2
 
 
 
